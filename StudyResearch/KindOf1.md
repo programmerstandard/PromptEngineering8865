@@ -49,7 +49,8 @@
 
 ## Kind Of Study Activities
 
-* Build A Study Schedule
+* Build A Study Schedule Suggestion
+* Build A Lesson Plan Suggestion
 * Provide A Simple Explanation
 * Provide Study Techniques Advice
 * Provide A Structure Summary Text
@@ -58,6 +59,7 @@
 * Generate Quizzes
 * Generate Flash Card Sets
 * Generate A Step By Step Guide
+* Generate Slide Deck
 * Provide A Hint From An Exercise Question
 * Grading From An Assignment
 * Provide A Guide To Learn From My Assignment Score
