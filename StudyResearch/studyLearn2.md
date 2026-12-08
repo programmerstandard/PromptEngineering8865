@@ -13,6 +13,6 @@ skill builder
      ```
 2. Type this following prompt:
 		 
-		 ```c
+		 ```
 		 /skill-creator Turn [my notes] into a skill 
 		 ```
