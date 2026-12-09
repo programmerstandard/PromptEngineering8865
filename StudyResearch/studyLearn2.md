@@ -14,5 +14,5 @@ skill builder
 2. Type this following prompt:
 		 
 		 ```
-		 /skill-creator Turn [my notes] into a skill 
+		 /skill-creator Turn [my notes] with [learning-experience]
 		 ```
